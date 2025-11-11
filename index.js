@@ -1,1 +1,1 @@
-console.log('Heelo JavaScript');
+console.log('สวัสดีครับผม');
